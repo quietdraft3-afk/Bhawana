@@ -2,6 +2,14 @@
   "items": [
     {
       "category": "Travel",
+      "title": "Gosaikunda ",
+      "lat": 28.08255646681127,
+      "lng": 85.41488719282606,
+      "image": "/uploads/img-20241117-155541-1796293668345.jpg",
+      "text": "Hiking to Gosaikunda with friends was one of the most peaceful trips I have ever taken. Away from the noise of the city, the trail opened up to a stunning mountain range and quiet alpine lakes that felt almost surreal. Sharing the climb with good friends and soaking in the calm of the high mountains made the whole journey truly unforgettable."
+    },
+    {
+      "category": "Travel",
       "title": "Mardi Trek",
       "lat": 28.4337,
       "image": "/uploads/img-20221116-230529-342-1--1796292552471.webp",
