@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "title": "Farming Retreat Center",
-      "lat": 27.826,
-      "lng": 85.255,
-      "category": "Project",
-      "text": "Thesis project — a nature-integrated retreat in Kakani, Nuwakot.",
-      "image": "/placeholders/project-retreat.svg",
-      "link": "/projects/farming-retreat-center"
-    },
-    {
       "title": "Sainbu Landpooling Housing",
       "lat": 27.648,
       "lng": 85.301,
