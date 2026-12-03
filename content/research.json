@@ -2,13 +2,13 @@
   "items": [
     {
       "slug": "15-minute-city-kathmandu",
-      "title": "A Comparative Study of Two Kathmandu Neighborhoods Through a 15-Minute-City Lens",
-      "status": "Currently working",
+      "title": "A Comparative Study of Two Neighborhoods through a 15-Minute City Lens",
+      "status": "Ongoing",
       "year": "2025 – ongoing",
-      "collaborators": "",
+      "collaborators": "Bhawana Aryal, Rejina Adhikari, Smriti Sigdel, Sujan Shilpakar",
       "abstract": "How close do Kathmandu's neighbourhoods come to the 15-minute-city ideal? This study compares two neighbourhoods by collecting data on accessibility, mobility, land use and social patterns, and uses mapping tools to visualise distances, amenities and connectivity.",
       "methods": "Field surveys · accessibility and mobility data collection · GIS mapping of distances, amenities and connectivity",
-      "image": "/placeholders/research-map.svg",
+      "image": "/uploads/artboard-1-1796304689460.png",
       "paper": ""
     },
     {
