@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "title": "New Road Stretch Redesign",
-      "lat": 27.7047,
-      "lng": 85.3086,
-      "category": "Project",
-      "text": "Pedestrian-first streetscape proposal in the heart of Kathmandu.",
-      "image": "/placeholders/project-newroad.svg",
-      "link": "/projects/newroad-stretch-redesign"
-    },
-    {
       "title": "Thapathali Campus, IOE",
       "lat": 27.694,
       "lng": 85.3165,
