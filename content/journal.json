@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-24",
-      "category": "Personal",
-      "gallery": [],
-      "tags": [],
-      "title": "Something",
-      "slug": "something"
-    },
-    {
       "slug": "welcome-to-my-corner",
       "title": "Welcome to my corner of the internet",
       "date": "2026-08-11",
