@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "category": "Fieldwork",
+      "caption": "Renovation Project",
+      "src": "/uploads/img-20230516-105821-1796754605128.jpg"
+    },
+    {
       "category": "Events",
       "caption": "UTSARGA EVENT",
       "src": "/uploads/screenshot-2026-12-09-001113-1796754582889.png"
