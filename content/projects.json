@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "slug": "greater-tundikhel-park",
-      "title": "Greater Tundikhel Park",
-      "year": "2025",
-      "location": "Tundikhel, Tansen, Palpa",
-      "type": "International Competition",
-      "category": "Urban Park / Public Space",
-      "tags": [
-        "winner",
-        "public space",
-        "inclusive design",
-        "competition"
-      ],
-      "featured": true,
-      "award": "1st Prize — Cities for Women International Urban Design Competition (UNOPS Nepal, UN-Habitat, Cities Alliance; co-funded by the EU and USAID)",
-      "collaborators": "Bhawana Aryal, Rejina Adhikari, Smriti Sigdel, Sneha Khanal, Somya Pathak",
-      "role": "Concept development, circulation networks within and around the site, and post-production.",
-      "summary": "An inclusive, safe and contextually rich urban park in Tansen that responds to the diverse needs of women, children and the community — the winning entry of the Cities for Women International Urban Design Competition 2025.",
-      "concept": "Empowering Spaces: A Layered Landscape of Movement, Healing, and Belonging. The design creates spaces that allow for visibility, participation, comfort and care — each zone contributing to physical, emotional and social well-being.",
-      "body": "The park envisions a space where women feel seen, safe, connected and celebrated — a place where different needs and rhythms of life meet, from active movement to calm healing, from economic opportunity to social expression. The design celebrates the spirit of Tansen through local materials, public gathering spaces and symbolic elements; a market space highlights local Dhaka fabric, supporting women vendors and reflecting cultural identity.\n\nThe site is planned with a zonal layout to manage flow, access and experience. At the entrance, organised parking for 30 cars, 3 buses and 40 bikes ensures smooth vehicle flow. The marketplace sits near the entry zone, and an existing stage is retained and renovated in local stone. At the heart of the park is a sunken sports zone — a flexible open ground for football, karate and local sporting events.\n\nA women's park provides safe, shaded seating, resting spots and interactive mural walls that showcase the strength of women in society. A sand play area serves children with soft surfaces. Universal accessibility runs throughout — ramps and inclusive facilities ensure that people with disabilities, elderly users and children navigate the site with ease. Recycled materials appear in benches, shading and signage, and locally available materials keep the park cost-effective and low-maintenance.",
-      "cover": "/uploads/woman-play-somya-1796285536547.jpg",
-      "gallery": [
-        {
-          "src": "/uploads/concept-1796286867625.jpg",
-          "caption": "Concept: designed as a safe and inclusive public space that responds to the daily needs of elderly people, women, children and the community"
-        },
-        {
-          "src": "/uploads/bhawana-aryal-graduate-portfolio-page-04-1796286029045.jpg",
-          "caption": "Master plan : a layered landscape of movement, healing and belonging"
-        },
-        {
-          "src": "/uploads/sectional-narratives-1796295055376.jpg",
-          "caption": "Sectional Narratives "
-        },
-        {
-          "src": "/uploads/mural-walkway-1796294884257.jpg",
-          "caption": "Expression Through Mural Art: The space portrays a serene, inclusive walkway where women’s presence and stories come alive through art and landscape. The mural wall symbolizes collective female expression. It’s a poetic space where women reclaim visibility, voice, and belonging in the public realm."
-        },
-        {
-          "src": "/uploads/healing-page-05-1796295424328.jpg",
-          "caption": "A serene circular garden centered around a godess statue, where flowing water and vibrant flora create a sanctuary for healing, reflection, and presence."
-        },
-        {
-          "src": "/uploads/healing-page-04-1796295570220.jpg",
-          "caption": "Play Areas: An interactive , secure  space and playful forms that nurture exploration, safety, and social learning"
-        },
-        {
-          "src": "/uploads/rain-1-budabudi-1796295089292.jpg",
-          "caption": "Old Age Park Area : A quiet corner of comfort and dignity, where elders find peace, connection, and care."
-        },
-        {
-          "src": "/uploads/overall-3d-1796295197878.jpg",
-          "caption": "Overall 3d Visualization"
-        }
-      ],
-      "coords": {
-        "lat": 27.8675,
-        "lng": 83.5468
-      }
-    },
-    {
       "slug": "farming-retreat-center",
       "title": "Farming Retreat Center",
       "year": "2025",
@@ -126,6 +66,66 @@
       "coords": {
         "lat": 27.826,
         "lng": 85.255
+      }
+    },
+    {
+      "slug": "greater-tundikhel-park",
+      "title": "Greater Tundikhel Park",
+      "year": "2025",
+      "location": "Tundikhel, Tansen, Palpa",
+      "type": "International Competition",
+      "category": "Urban Park / Public Space",
+      "tags": [
+        "winner",
+        "public space",
+        "inclusive design",
+        "competition"
+      ],
+      "featured": true,
+      "award": "1st Prize — Cities for Women International Urban Design Competition (UNOPS Nepal, UN-Habitat, Cities Alliance; co-funded by the EU and USAID)",
+      "collaborators": "Bhawana Aryal, Rejina Adhikari, Smriti Sigdel, Sneha Khanal, Somya Pathak",
+      "role": "Concept development, circulation networks within and around the site, and post-production.",
+      "summary": "An inclusive, safe and contextually rich urban park in Tansen that responds to the diverse needs of women, children and the community — the winning entry of the Cities for Women International Urban Design Competition 2025.",
+      "concept": "Empowering Spaces: A Layered Landscape of Movement, Healing, and Belonging. The design creates spaces that allow for visibility, participation, comfort and care — each zone contributing to physical, emotional and social well-being.",
+      "body": "The park envisions a space where women feel seen, safe, connected and celebrated — a place where different needs and rhythms of life meet, from active movement to calm healing, from economic opportunity to social expression. The design celebrates the spirit of Tansen through local materials, public gathering spaces and symbolic elements; a market space highlights local Dhaka fabric, supporting women vendors and reflecting cultural identity.\n\nThe site is planned with a zonal layout to manage flow, access and experience. At the entrance, organised parking for 30 cars, 3 buses and 40 bikes ensures smooth vehicle flow. The marketplace sits near the entry zone, and an existing stage is retained and renovated in local stone. At the heart of the park is a sunken sports zone — a flexible open ground for football, karate and local sporting events.\n\nA women's park provides safe, shaded seating, resting spots and interactive mural walls that showcase the strength of women in society. A sand play area serves children with soft surfaces. Universal accessibility runs throughout — ramps and inclusive facilities ensure that people with disabilities, elderly users and children navigate the site with ease. Recycled materials appear in benches, shading and signage, and locally available materials keep the park cost-effective and low-maintenance.",
+      "cover": "/uploads/woman-play-somya-1796285536547.jpg",
+      "gallery": [
+        {
+          "src": "/uploads/concept-1796286867625.jpg",
+          "caption": "Concept: designed as a safe and inclusive public space that responds to the daily needs of elderly people, women, children and the community"
+        },
+        {
+          "src": "/uploads/bhawana-aryal-graduate-portfolio-page-04-1796286029045.jpg",
+          "caption": "Master plan : a layered landscape of movement, healing and belonging"
+        },
+        {
+          "src": "/uploads/sectional-narratives-1796295055376.jpg",
+          "caption": "Sectional Narratives "
+        },
+        {
+          "src": "/uploads/mural-walkway-1796294884257.jpg",
+          "caption": "Expression Through Mural Art: The space portrays a serene, inclusive walkway where women’s presence and stories come alive through art and landscape. The mural wall symbolizes collective female expression. It’s a poetic space where women reclaim visibility, voice, and belonging in the public realm."
+        },
+        {
+          "src": "/uploads/healing-page-05-1796295424328.jpg",
+          "caption": "A serene circular garden centered around a godess statue, where flowing water and vibrant flora create a sanctuary for healing, reflection, and presence."
+        },
+        {
+          "src": "/uploads/healing-page-04-1796295570220.jpg",
+          "caption": "Play Areas: An interactive , secure  space and playful forms that nurture exploration, safety, and social learning"
+        },
+        {
+          "src": "/uploads/rain-1-budabudi-1796295089292.jpg",
+          "caption": "Old Age Park Area : A quiet corner of comfort and dignity, where elders find peace, connection, and care."
+        },
+        {
+          "src": "/uploads/overall-3d-1796295197878.jpg",
+          "caption": "Overall 3d Visualization"
+        }
+      ],
+      "coords": {
+        "lat": 27.8675,
+        "lng": 83.5468
       }
     },
     {
