@@ -12,16 +12,6 @@
       "paper": ""
     },
     {
-      "status": "Ongoing",
-      "year": "2026",
-      "title": "A Predictive Decision-Support Framework for Sustainable Land Transformation in Rapidly Urbanizing Regions",
-      "collaborators": "Arun Paudel, Kabin Lamichhane",
-      "abstract": "This ongoing research aims to develop a predictive decision-support framework for sustainable land transformation in rapidly urbanizing regions of Nepal. By integrating GIS, remote sensing, predictive modelling, land capability assessment, and environmental risk analysis, the study seeks to identify suitable areas for future development while minimizing environmental impacts and protecting agricultural land.",
-      "image": "/uploads/screenshot-2026-12-09-020122-1796761001037.png",
-      "methods": "GIS and remote sensing, land use and land cover (LULC) change analysis,",
-      "slug": "a-predictive-decision-support-framework-for-sustainable-land-transformation-in-rapidly-urbanizing-regions"
-    },
-    {
       "slug": "tharu-settlement-patterns",
       "title": "Spatial Hierarchy and Domestic Space in Tharu Vernacular Architecture: A Space Syntax Analysis of Dwellings in Gochhada, Nawalpur, Nepal",
       "status": "Ongoing",
@@ -31,6 +21,16 @@
       "methods": "Field observation · site mapping, diagrams and sketches · structured written reporting",
       "image": "/uploads/tharu-house-1796304907742.png",
       "paper": ""
+    },
+    {
+      "status": "Ongoing",
+      "year": "2026",
+      "title": "A Predictive Decision-Support Framework for Sustainable Land Transformation in Rapidly Urbanizing Regions",
+      "collaborators": "Arun Paudel, Kabin Lamichhane",
+      "abstract": "This ongoing research aims to develop a predictive decision-support framework for sustainable land transformation in rapidly urbanizing regions of Nepal. By integrating GIS, remote sensing, predictive modelling, land capability assessment, and environmental risk analysis, the study seeks to identify suitable areas for future development while minimizing environmental impacts and protecting agricultural land.",
+      "image": "/uploads/screenshot-2026-12-09-020122-1796761001037.png",
+      "methods": "GIS and remote sensing, land use and land cover (LULC) change analysis,",
+      "slug": "a-predictive-decision-support-framework-for-sustainable-land-transformation-in-rapidly-urbanizing-regions"
     }
   ]
 }
