@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "category": "Travel",
+      "caption": "Mardi Trek",
+      "src": "/uploads/img-20221116-230529-342-1--1796759774030.webp"
+    },
+    {
       "category": "Events",
       "caption": "USYC",
       "src": "/uploads/usyc-workshop-iv-day-1-20261128-00142-1796755373283.jpg"
