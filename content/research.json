@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "slug": "15-minute-city-kathmandu",
-      "title": "A Comparative Study of Two Neighborhoods through a 15-Minute City Lens",
-      "status": "Ongoing",
-      "year": "2025 – ongoing",
-      "collaborators": "Bhawana Aryal, Rejina Adhikari, Smriti Sigdel, Sujan Shilpakar",
-      "abstract": "How close do Kathmandu's neighbourhoods come to the 15-minute-city ideal? This study compares two neighbourhoods by collecting data on accessibility, mobility, land use and social patterns, and uses mapping tools to visualise distances, amenities and connectivity.",
-      "methods": "Field surveys · accessibility and mobility data collection · GIS mapping of distances, amenities and connectivity",
-      "image": "/uploads/artboard-1-1796304689460.png",
-      "paper": ""
-    },
-    {
       "slug": "tharu-settlement-patterns",
       "title": "Spatial Hierarchy and Domestic Space in Tharu Vernacular Architecture: A Space Syntax Analysis of Dwellings in Gochhada, Nawalpur, Nepal",
       "status": "Ongoing",
@@ -20,6 +9,17 @@
       "abstract": "A field-based study of the spatial logic of Tharu settlements  how dwellings, shared spaces and circulation are arranged, and what these patterns reveal about community life. Site maps, diagrams and sketches document spatial arrangements, supported by structured field notes and observations.",
       "methods": "Field observation · site mapping, diagrams and sketches · structured written reporting",
       "image": "/uploads/tharu-house-1796304907742.png",
+      "paper": ""
+    },
+    {
+      "slug": "15-minute-city-kathmandu",
+      "title": "A Comparative Study of Two Neighborhoods through a 15-Minute City Lens",
+      "status": "Ongoing",
+      "year": "2025 – ongoing",
+      "collaborators": "Bhawana Aryal, Rejina Adhikari, Smriti Sigdel, Sujan Shilpakar",
+      "abstract": "How close do Kathmandu's neighbourhoods come to the 15-minute-city ideal? This study compares two neighbourhoods by collecting data on accessibility, mobility, land use and social patterns, and uses mapping tools to visualise distances, amenities and connectivity.",
+      "methods": "Field surveys · accessibility and mobility data collection · GIS mapping of distances, amenities and connectivity",
+      "image": "/uploads/artboard-1-1796304689460.png",
       "paper": ""
     },
     {
