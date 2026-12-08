@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "category": "Travel",
+      "caption": "Gosaikunda Trek",
+      "src": "/uploads/img-20241118-135623-1796754656000.jpg"
+    },
+    {
       "category": "Fieldwork",
       "caption": "Construction ",
       "src": "/uploads/img-20230827-175455-1796754634594.jpg"
