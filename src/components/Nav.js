@@ -10,7 +10,6 @@ const LINKS = [
   { href: "/research", label: "Research" },
   { href: "/journal", label: "Journal" },
   { href: "/life", label: "Life" },
-  { href: "/map", label: "Map" },
   { href: "/connect", label: "Connect" },
 ];
 
