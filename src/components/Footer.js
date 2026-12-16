@@ -20,7 +20,6 @@ export default function Footer({ site }) {
             <Link href="/research">Research</Link>
             <Link href="/journal">Journal</Link>
             <Link href="/life">Life</Link>
-            <Link href="/map">Map</Link>
             <Link href="/connect">Connect</Link>
           </div>
         </div>
